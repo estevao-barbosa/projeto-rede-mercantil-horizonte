@@ -1,4 +1,4 @@
-# Dashboard de Vendas, Metas e Margem | Rede Mercantil Horizonte
+# Dashboard de Vendas | Rede Mercantil Horizonte
 
 Relatório gerencial em **Power BI** construído a partir de arquivos Excel com dados sujos: ETL em **Power Query**, modelo em **estrela**, **38 medidas de negócio e 6 de títulos dinâmicos em DAX** e **5 páginas** de análise com navegação por botões.
 
